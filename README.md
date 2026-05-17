@@ -16,6 +16,6 @@ pip install pywin32 psutil winotify
 
 At the top of the script you can change:
 
-- `SOCIAL_MEDIA_KEYWORDS` — which sites/apps names to track
-- `NOTIFY_EVERY` — how often to notify (default: 20 min)
-- `RESET_AFTER` — how long away before the timer resets (default: 30 min)
+- `SOCIAL_MEDIA_KEYWORDS` - which sites/apps names to track
+- `NOTIFY_EVERY` - how often to notify (default: 20 min)
+- `RESET_AFTER` - how long away before the timer resets (default: 30 min)
