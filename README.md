@@ -4,11 +4,9 @@ A simple Python script that notifies you when you've been on social media for to
 
 ## How it works
 
-- Checks your active window name every 2 seconds
-- Sends a Windows notification after every 20 consecutive minutes of doomscrolling
-- Resets if you've been away from social media for 30 minutes
+Checks if your active window name matches with any popular social media name and sends a Windows notification after every 20 consecutive minutes of doomscrolling. Resets if you've been away from social media for 30 minutes.
 
-## Install
+## Install dependencies
 
 ```
 pip install pywin32 psutil winotify
